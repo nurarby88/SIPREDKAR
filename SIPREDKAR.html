@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIPREDKAR | Sistem Informasi Partisipasi REDKAR</title>
+<style>
+:root{--navy:#142b4a;--blue:#1e5b91;--red:#d93636;--bg:#f3f6fa;--ink:#1d2939;--muted:#667085;--line:#e4e9f0;--green:#168653;--amber:#b7791f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:14px/1.5 Inter,Segoe UI,Arial,sans-serif;color:var(--ink)}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:9px;padding:10px 14px;font-weight:650}.primary{background:var(--blue);color:white}.danger{background:#fff0f0;color:#b42318;border:1px solid #ffd5d5}.soft{background:#edf3f9;color:var(--blue)}.muted{color:var(--muted)}.hidden{display:none!important}
+.login-wrap{min-height:100vh;display:grid;place-items:center;padding:22px;background:linear-gradient(135deg,#102844,#1f5b8d)}.login-card{background:white;width:min(440px,100%);border-radius:18px;padding:30px;box-shadow:0 20px 60px #06182d55}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:44px;height:44px;border-radius:12px;background:var(--red);display:grid;place-items:center;color:white;font-size:22px;font-weight:900}.brand h1{font-size:18px;margin:0;color:var(--navy)}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}.login-card h2{margin:26px 0 5px;font-size:23px}.field{margin:14px 0}.field label{display:block;font-weight:650;margin-bottom:6px;font-size:13px}.field input,.field select,.field textarea{width:100%;border:1px solid #d0d8e2;border-radius:9px;padding:11px 12px;background:#fff;color:var(--ink)}.field textarea{min-height:85px;resize:vertical}.full{width:100%}.demo-note{background:#f1f6fb;border:1px solid #dce8f4;padding:12px;border-radius:10px;margin-top:18px;font-size:12px;color:#475467}.app{min-height:100vh}.topbar{height:68px;background:var(--navy);color:white;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100vw - 1180px)/2));gap:16px}.topbrand{display:flex;align-items:center;gap:10px;font-weight:750}.topbrand .brand-mark{width:36px;height:36px}.top-actions{display:flex;align-items:center;gap:12px}.top-actions small{color:#d4dfeb}.shell{max-width:1180px;margin:24px auto;padding:0 18px;display:grid;grid-template-columns:225px 1fr;gap:22px}.sidebar,.panel,.stat{background:white;border:1px solid var(--line);border-radius:13px}.sidebar{padding:12px;height:max-content}.side-label{font-size:11px;color:#98a2b3;font-weight:800;letter-spacing:.08em;padding:10px 10px 6px}.navbtn{width:100%;text-align:left;background:transparent;color:#475467;padding:11px 12px;margin:2px 0}.navbtn.active{background:#eaf2f9;color:var(--blue)}.content h2{margin:0 0 4px;font-size:23px;color:var(--navy)}.sub{color:var(--muted);margin:0 0 20px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:18px 0}.stat{padding:16px}.stat .label{font-size:12px;color:var(--muted)}.stat .num{font-size:27px;font-weight:800;color:var(--navy);margin-top:4px}.panel{padding:19px;margin:15px 0}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.panel h3{margin:0;font-size:16px;color:var(--navy)}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.checks{display:flex;gap:16px;flex-wrap:wrap;padding:9px 0}.checks label{display:flex;gap:8px;align-items:center}.checks input{accent-color:var(--blue)}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);font-size:13px;vertical-align:top}th{color:#667085;background:#f8fafc;font-size:11px;text-transform:uppercase;letter-spacing:.04em}.pill{display:inline-block;padding:4px 8px;border-radius:30px;font-size:11px;font-weight:700;background:#f2f4f7;color:#475467}.pill.ok{background:#e8f7ef;color:#137547}.pill.wait{background:#fff4df;color:#946200}.pill.fix{background:#fff0e8;color:#a44913}.pill.no{background:#ffeded;color:#b42318}.actions{display:flex;gap:7px;flex-wrap:wrap}.actions button{padding:6px 9px;font-size:12px}.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:12px}.toolbar input,.toolbar select{border:1px solid #d0d8e2;border-radius:8px;padding:9px;background:white}.hint{font-size:12px;color:var(--muted);margin-top:6px}.file-list{font-size:12px;color:var(--muted);margin-top:6px}.empty{text-align:center;color:var(--muted);padding:25px}.toast{position:fixed;bottom:20px;right:20px;background:#152b45;color:white;padding:12px 16px;border-radius:10px;box-shadow:0 8px 30px #0002;z-index:10;max-width:min(420px,90vw)}.report-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.report-grid .wide{grid-column:1/-1}.footer-note{font-size:11px;color:#98a2b3;text-align:center;padding:20px}.modal-backdrop{position:fixed;inset:0;background:#0b1d32aa;display:grid;place-items:center;padding:18px;z-index:30}.detail-modal{background:#fff;width:min(760px,100%);max-height:90vh;overflow:auto;border-radius:15px;padding:22px;box-shadow:0 20px 60px #0004}.detail-modal h3{margin:0;color:var(--navy)}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.detail-item{padding:10px;background:#f8fafc;border-radius:9px}.evidence-preview{display:block;max-width:100%;max-height:420px;margin:10px auto;border:1px solid var(--line);border-radius:9px}.evidence-card{border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}.modal-head{display:flex;justify-content:space-between;align-items:center;gap:12px}@media(max-width:560px){.detail-grid{grid-template-columns:1fr}}
+@media(max-width:850px){.shell{grid-template-columns:1fr}.sidebar{display:flex;overflow:auto;gap:5px}.side-label{display:none}.navbtn{white-space:nowrap;width:auto}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.topbar{padding:0 14px}.top-actions small{display:none}.shell{margin:15px auto;padding:0 12px}.stats{gap:8px}.stat{padding:12px}.stat .num{font-size:23px}.grid2,.report-grid{grid-template-columns:1fr}.report-grid .wide{grid-column:auto}.panel{padding:14px}}
+
+/* Penyesuaian responsif untuk layar ponsel */
+@media(max-width:850px){
+  .shell,.content,.panel{min-width:0;}
+  .sidebar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:6px;}
+  .navbtn{width:100%;min-width:0;white-space:normal;text-align:left;margin:0;padding:10px 9px;line-height:1.35;}
+  .table-wrap{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;}
+}
+@media(max-width:560px){
+  html,body{width:100%;max-width:100%;overflow-x:hidden;}
+  .app{width:100%;max-width:100%;}
+  .shell{width:100%;margin:12px auto;padding:0 10px;gap:12px;}
+  .sidebar{border-radius:12px;padding:8px;}
+  .navbtn{font-size:12px;padding:9px 7px;}
+  .content{width:100%;min-width:0;}
+  .panel{width:100%;max-width:100%;}
+  .field input,.field select,.field textarea{max-width:100%;min-width:0;}
+}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<div id="loginView" class="login-wrap"><div class="login-card"><div class="brand"><div class="brand-mark">S</div><div><h1>SIPREDKAR</h1><p>Sistem Informasi Partisipasi REDKAR</p></div></div><h2>Masuk ke akun</h2><p class="muted">Gunakan akun yang telah didaftarkan oleh Admin Dinas.</p><form id="loginForm"><div class="field"><label>Email</label><input id="loginEmail" type="email" required placeholder="nama@email.com"></div><div class="field"><label>Kata sandi</label><input id="loginPass" type="password" required placeholder="Masukkan kata sandi"></div><button class="primary full" type="submit">Masuk</button></form><div class="demo-note"><b>Mode penyimpanan online</b><br>Data akun, laporan, dan bukti tersimpan di Supabase. Gunakan akun yang telah dibuat Admin Dinas.<br><span>Jangan membagikan kata sandi kepada orang lain.</span></div></div></div>
+<div id="appView" class="app hidden"><header class="topbar"><div class="topbrand"><div class="brand-mark">S</div><div>SIPREDKAR <small style="display:block;font-size:10px;font-weight:400;color:#c9d8e7">SISTEM INFORMASI PARTISIPASI REDKAR</small></div></div><div class="top-actions"><small id="whoami"></small><button class="soft" id="logoutBtn">Keluar</button></div></header><div class="shell"><aside class="sidebar" id="sidebar"></aside><main class="content" id="mainContent"></main></div><div class="footer-note">Sistem Informasi Partisipasi REDKAR Kabupaten Cirebon · Terhubung ke Supabase</div></div>
+<div id="toast" class="toast hidden"></div>
+<script>
+const SUPABASE_URL='https://yaxvyliosogxahjjoswb.supabase.co';
+const SUPABASE_ANON_KEY='sb_publishable_c1LnQGat_8fnTUtQtg7Q5w_YXs_QSG3';
+const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
+const $=s=>document.querySelector(s),today=()=>new Date().toISOString().slice(0,10),monthNow=()=>today().slice(0,7);
+const fmt=d=>d?new Date(d+'T00:00:00').toLocaleDateString('id-ID',{day:'2-digit',month:'short',year:'numeric'}):'-';
+let current=null,active='dashboard',memberRecord=null,reports=[],members=[];
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toast(t){$('#toast').textContent=t;$('#toast').classList.remove('hidden');setTimeout(()=>$('#toast').classList.add('hidden'),3500)}
+function errMsg(e){console.error(e);toast(e?.message||'Terjadi kesalahan. Periksa koneksi dan pengaturan Supabase.')}
+function roles(r){let a=r.roles||[];return a.map(x=>x==='Pelapor'?'Pelapor':'Pembantu Pemadaman').join(', ')}
+function status(s){let c=s==='Terverifikasi'?'ok':s==='Menunggu Verifikasi'?'wait':s==='Perlu Perbaikan'?'fix':'no';return `<span class="pill ${c}">${esc(s)}</span>`}
+function stat(label,num){return `<div class="stat"><div class="label">${label}</div><div class="num">${num}</div></div>`}
+function roleIsAdmin(){return current?.role==='admin'}
+async function loadProfile(){
+ const {data:{user},error}=await sb.auth.getUser();if(error)throw error;if(!user)throw new Error('Sesi login tidak ditemukan.');
+ const {data:p,error:pe}=await sb.from('profiles').select('id,nama,role').eq('id',user.id).single();if(pe)throw pe;
+ current={id:user.id,name:p.nama||user.email,email:user.email,role:p.role};
+ memberRecord=null;
+ if(p.role==='anggota'){
+  const {data:a,error:ae}=await sb.from('anggota_redkar').select('*').eq('profile_id',user.id).maybeSingle();if(ae)throw ae;
+  if(!a)throw new Error('Akun ini belum terhubung ke data anggota REDKAR. Hubungi Admin Dinas.');
+  memberRecord=a;current.name=a.nama||p.nama||user.email;current.kecamatan=a.kecamatan;current.desa=a.desa;current.memberId=a.id;
+ }
+}
+async function login(email,password){
+ const {error}=await sb.auth.signInWithPassword({email,password});if(error)throw error;
+ await loadProfile();active='dashboard';await showApp();
+}
+$('#loginForm').addEventListener('submit', async e=>{e.preventDefault();const btn=e.submitter||$('#loginForm').querySelector('button[type="submit"]');btn.disabled=true;try{await login($('#loginEmail').value.trim(),$('#loginPass').value)}catch(err){errMsg(err)}finally{btn.disabled=false}});
+$('#logoutBtn').addEventListener('click', async()=>{await sb.auth.signOut();current=null;reports=[];members=[];$('#appView').classList.add('hidden');$('#loginView').classList.remove('hidden')});
+async function showApp(){ $('#loginView').classList.add('hidden');$('#appView').classList.remove('hidden');$('#whoami').textContent=current.name+' · '+(roleIsAdmin()?'Admin Dinas':'Anggota REDKAR');renderNav();await loadData();render() }
+function renderNav(){const items=roleIsAdmin()?[['dashboard','▦','Dashboard'],['reports','▤','Data Partisipasi'],['members','♙','Data Anggota'],['recap','▥','Rekap Bulanan'],['accounts','＋','Panduan Akun']]:[['dashboard','▦','Dashboard Saya'],['new','＋','Buat Laporan'],['history','▤','Riwayat Laporan'],['profile','♙','Profil Saya']];$('#sidebar').innerHTML='<div class="side-label">MENU UTAMA</div>'+items.map(([id,ic,t])=>`<button class="navbtn ${active===id?'active':''}" data-page="${id}">${ic} &nbsp; ${t}</button>`).join('');document.querySelectorAll('[data-page]').forEach(b=>b.onclick=async()=>{active=b.dataset.page;renderNav();if(active!=='accounts')await loadData();render()})}
+async function loadData(){
+ if(roleIsAdmin()){
+  const {data:ev,error}=await sb.from('kejadian').select('*, partisipasi(peran, anggota_redkar(id,nama,email,profile_id)), eviden(id,nama_file,path_file), verifikasi(status,catatan,created_at)').order('created_at',{ascending:false});if(error)throw error;
+  reports=(ev||[]).map(mapReport);
+  const {data:mem,error:me}=await sb.from('anggota_redkar').select('*').order('nama');if(me)throw me;members=mem||[];
+ }else{
+  const {data:ev,error}=await sb.from('kejadian').select('*, partisipasi(peran, anggota_redkar(id,nama,email,profile_id)), eviden(id,nama_file,path_file), verifikasi(status,catatan,created_at)').eq('dibuat_oleh',current.id).order('created_at',{ascending:false});if(error)throw error;
+  reports=(ev||[]).map(mapReport);
+ }
+}
+function mapReport(r){
+ const p=r.partisipasi?.[0],a=p?.anggota_redkar;
+ return {id:r.id,userId:r.dibuat_oleh,memberName:a?.nama||current?.name||'-',memberEmail:a?.email||'',memberId:a?.id,date:r.tanggal_kejadian,time:String(r.waktu_kejadian||'').slice(0,5),type:r.jenis_kejadian,location:r.lokasi,kecamatan:r.kecamatan,desa:r.desa,roles:p?.peran||[],description:r.deskripsi||'',files:r.eviden||[],status:r.status_verifikasi,created:r.created_at,reviewNote:(r.verifikasi||[]).slice().sort((a,b)=>new Date(b.created_at)-new Date(a.created_at)).find(v=>v.status===r.status_verifikasi)?.catatan||''};
+}
+function myReports(){return reports}
+function verified(){return reports.filter(r=>r.status==='Terverifikasi')}
+async function render(){try{const pages=roleIsAdmin()?adminPages:memberPages;(pages[active]||pages.dashboard)();if(roleIsAdmin())bindAdminActions()}catch(e){errMsg(e)}}
+const memberPages={
+ dashboard(){let rs=myReports(),v=rs.filter(r=>r.status==='Terverifikasi');$('#mainContent').innerHTML=`<h2>Dashboard Anggota</h2><p class="sub">Ringkasan aktivitas pelaporan dan partisipasi Anda.</p><div class="stats">${stat('Total laporan',rs.length)}${stat('Terverifikasi',v.length)}${stat('Menunggu verifikasi',rs.filter(r=>r.status==='Menunggu Verifikasi').length)}${stat('Laporan bulan ini',rs.filter(r=>r.date?.startsWith(monthNow())).length)}</div><div class="panel"><div class="panel-head"><h3>Mulai pelaporan</h3><button class="primary" id="goNew">＋ Buat Laporan</button></div><p class="muted">Laporkan kejadian kebakaran yang Anda ketahui atau partisipasi Anda dalam membantu penanganan kejadian.</p></div><div class="panel"><h3>Laporan Terakhir</h3>${table(rs.slice(0,5),false)}</div>`;$('#goNew').onclick=()=>{active='new';renderNav();render()}},
+ new(){reportForm()},
+ history(){$('#mainContent').innerHTML=`<h2>Riwayat Laporan</h2><p class="sub">Daftar laporan yang pernah Anda kirimkan. Laporan berstatus Perlu Perbaikan dapat diedit dan dikirim ulang.</p><div class="panel">${myReports().length?myReports().map(r=>`<div class="evidence-card"><div class="panel-head"><b>${fmt(r.date)} · ${esc(r.time)}</b>${status(r.status)}</div><div><b>${esc(r.type)}</b> — ${esc(r.location)}, ${esc(r.desa)}, ${esc(r.kecamatan)}</div><div class="muted">Peran: ${esc(roles(r))}</div><p>${esc(r.description||'-')}</p><div class="actions"><button class="soft" data-member-view="${r.id}">Detail Laporan</button>${r.status==='Perlu Perbaikan'?`<button class="primary" data-edit-report="${r.id}">Edit Laporan</button>`:''}</div>${r.status==='Perlu Perbaikan'?`<div class="detail-item"><b>Catatan Admin Dinas</b><p>${esc(r.reviewNote||'Tidak ada catatan yang diberikan.')}</p></div>`:''}</div>`).join(''):'<div class="empty">Belum ada data laporan.</div>'}</div>`;document.querySelectorAll('[data-edit-report]').forEach(b=>b.onclick=()=>reportForm(b.dataset.editReport));document.querySelectorAll('[data-member-view]').forEach(b=>b.onclick=()=>viewReport(b.dataset.memberView))},
+ profile(){$('#mainContent').innerHTML=`<h2>Profil Saya</h2><p class="sub">Informasi akun anggota REDKAR.</p><div class="panel"><div class="grid2"><div><div class="muted">Nama</div><b>${esc(current.name)}</b></div><div><div class="muted">Email</div><b>${esc(current.email)}</b></div><div><div class="muted">Nomor HP</div><b>${esc(memberRecord?.no_hp||'-')}</b></div><div><div class="muted">Kecamatan</div><b>${esc(current.kecamatan||'-')}</b></div><div><div class="muted">Desa/Kelurahan</div><b>${esc(current.desa||'-')}</b></div><div><div class="muted">Tahun pembentukan</div><b>${esc(memberRecord?.tahun_pembentukan||'-')}</b></div></div><p class="hint">Perubahan data anggota dilakukan melalui Admin Dinas.</p></div>`}
+};
+const adminPages={
+ dashboard(){let rs=verified(),m=monthNow(),monthly=rs.filter(r=>r.date?.startsWith(m));$('#mainContent').innerHTML=`<h2>Dashboard Admin Dinas</h2><p class="sub">Pemantauan laporan dan partisipasi REDKAR Kabupaten Cirebon.</p><div class="stats">${stat('Laporan terverifikasi bulan ini',monthly.length)}${stat('Anggota unik berpartisipasi',new Set(monthly.map(r=>r.memberId)).size)}${stat('Peran/partisipasi tercatat',monthly.reduce((n,r)=>n+r.roles.length,0))}${stat('Menunggu verifikasi',reports.filter(r=>r.status==='Menunggu Verifikasi').length)}</div><div class="panel"><div class="panel-head"><h3>Laporan terbaru</h3><button class="soft" id="toReports">Lihat semua</button></div>${table(reports.slice(0,7),true)}</div><div class="panel"><h3>Catatan penghitungan</h3><p class="muted">Satu pengajuan mewakili satu anggota pada satu kejadian. Anggota unik dihitung berdasarkan ID anggota. Satu anggota dapat mencatat kedua peran.</p></div>`;$('#toReports').onclick=()=>{active='reports';renderNav();render()}},
+ reports(){$('#mainContent').innerHTML=`<h2>Data Partisipasi</h2><p class="sub">Periksa dan verifikasi laporan anggota REDKAR.</p><div class="panel"><div class="toolbar"><input id="searchReport" placeholder="Cari nama, lokasi, kecamatan..."><select id="filterStatus"><option value="">Semua status</option><option>Menunggu Verifikasi</option><option>Terverifikasi</option><option>Perlu Perbaikan</option><option>Ditolak</option></select><input type="month" id="filterMonth" value="${monthNow()}"></div><div id="reportTable">${table(reports,true)}</div></div>`;['searchReport','filterStatus','filterMonth'].forEach(id=>$('#'+id).oninput=filterReports)},
+ members(){$('#mainContent').innerHTML=`<h2>Data Anggota</h2><p class="sub">Daftar anggota REDKAR yang terhubung dengan akun login.</p><div class="panel"><div class="toolbar"><input id="memberSearch" placeholder="Cari nama, email, atau kecamatan..."></div><div id="memberTable">${memberTable()}</div></div>`;$('#memberSearch').oninput=()=>$('#memberTable').innerHTML=memberTable($('#memberSearch').value)},
+ recap(){let m=$('#recapMonth')?.value||monthNow(),rs=reports.filter(r=>r.date?.startsWith(m)&&['Terverifikasi','Ditolak'].includes(r.status)),ok=rs.filter(r=>r.status==='Terverifikasi'),rejected=rs.filter(r=>r.status==='Ditolak'),pel=ok.filter(r=>r.roles.includes('Pelapor')),bantu=ok.filter(r=>r.roles.includes('Pembantu Pemadaman'));$('#mainContent').innerHTML=`<h2>Rekap Bulanan</h2><p class="sub">Rekap laporan terverifikasi dan ditolak berdasarkan tanggal kejadian.</p><div class="panel"><div class="toolbar"><label style="align-self:center">Bulan:</label><input type="month" id="recapMonth" value="${m}"><button class="soft" id="exportCsv">Ekspor CSV</button></div><div class="stats">${stat('Laporan terverifikasi',ok.length)}${stat('Laporan ditolak',rejected.length)}${stat('Anggota unik (terverifikasi)',new Set(ok.map(r=>r.memberId)).size)}${stat('Peran sebagai pelapor (terverifikasi)',pel.length)}${stat('Peran pembantu (terverifikasi)',bantu.length)}</div><h3>Rincian laporan</h3>${table(rs,true)}</div><p class="hint">Rincian dan CSV memuat laporan Terverifikasi serta Ditolak. Jumlah anggota unik dan peran hanya dihitung dari laporan Terverifikasi; laporan Ditolak ditampilkan terpisah dan tidak menambah jumlah terverifikasi.</p>`;$('#recapMonth').onchange=()=>render();$('#exportCsv').onclick=()=>exportCSV(rs)},
+ accounts(){$('#mainContent').innerHTML=`<h2>Pengelolaan Akun</h2><p class="sub">Akun anggota dibuat oleh Admin Dinas melalui Supabase Authentication, bukan dari halaman publik.</p><div class="panel"><h3>Menambahkan anggota baru</h3><ol><li>Buka Supabase → Authentication → Users → Add user.</li><li>Masukkan email dan kata sandi awal anggota.</li><li>Trigger database membuat profil dengan role <b>anggota</b> secara otomatis.</li><li>Tambahkan data anggota ke tabel <b>anggota_redkar</b> dan isi <b>profile_id</b> dengan ID akun tersebut.</li></ol><p class="hint">Pembuatan akun langsung dari browser sengaja tidak diaktifkan karena membutuhkan hak istimewa server. Jangan pernah memasukkan service_role key ke HTML.</p></div><div class="panel"><h3>Daftar anggota</h3>${memberTable()}</div>`}
+};
+function renderNavSafe(){renderNav()}
+function table(rows,admin){if(!rows.length)return '<div class="empty">Belum ada data laporan.</div>';return `<div class="table-wrap"><table><thead><tr><th>Tanggal</th>${admin?'<th>Anggota</th>':''}<th>Lokasi</th><th>Peran</th><th>Status</th>${admin?'<th>Aksi</th>':''}</tr></thead><tbody>${rows.map(r=>`<tr><td>${fmt(r.date)}<br><span class="muted">${esc(r.time)}</span></td>${admin?`<td>${esc(r.memberName)}<br><span class="muted">${esc(r.kecamatan)}</span></td>`:''}<td>${esc(r.location)}<br><span class="muted">${esc(r.desa)}, ${esc(r.kecamatan)}</span></td><td>${esc(roles(r))}</td><td>${status(r.status)}</td>${admin?`<td><div class="actions"><button class="soft" data-view="${r.id}">Detail</button>${r.status!=='Terverifikasi'?`<button class="primary" data-verify="${r.id}">Verifikasi</button>`:''}</div></td>`:''}</tr>`).join('')}</tbody></table></div>`}
+function bindAdminActions(){document.querySelectorAll('[data-verify]').forEach(b=>b.onclick=()=>review(b.dataset.verify));document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>viewReport(b.dataset.view))}
+function filterReports(){let q=$('#searchReport').value.toLowerCase(),s=$('#filterStatus').value,m=$('#filterMonth').value;let rows=reports.filter(r=>(!q||[r.memberName,r.location,r.kecamatan,r.desa].join(' ').toLowerCase().includes(q))&&(!s||r.status===s)&&(!m||r.date?.startsWith(m)));$('#reportTable').innerHTML=table(rows,true);bindAdminActions()}
+function memberTable(q=''){let arr=members.filter(u=>!q||[u.nama,u.email,u.kecamatan,u.desa].join(' ').toLowerCase().includes(q.toLowerCase()));if(!arr.length)return '<div class="empty">Belum ada anggota yang cocok.</div>';return `<div class="table-wrap"><table><thead><tr><th>Nama</th><th>Email</th><th>Nomor HP</th><th>Kecamatan</th><th>Desa/Kelurahan</th><th>Status</th></tr></thead><tbody>${arr.map(u=>`<tr><td>${esc(u.nama)}</td><td>${esc(u.email||'-')}</td><td>${esc(u.no_hp||'-')}</td><td>${esc(u.kecamatan||'-')}</td><td>${esc(u.desa||'-')}</td><td>${esc(u.status||'-')}</td></tr>`).join('')}</tbody></table></div>`}
+async function reportForm(reportId=null){
+ const editing=!!reportId, report=editing?reports.find(x=>x.id===reportId):null;
+ if(editing&&(!report||report.status!=='Perlu Perbaikan'||report.userId!==current.id)){toast('Laporan ini tidak dapat diedit.');return}
+ $('#mainContent').innerHTML=`<h2>${editing?'Perbaiki Laporan Partisipasi':'Buat Laporan Partisipasi'}</h2><p class="sub">${editing?'Periksa catatan Admin Dinas, perbaiki data, lalu kirim ulang.':'Isi laporan sesuai kejadian dan peran yang Anda lakukan.'}</p>${editing?`<div class="panel"><b>Catatan Admin Dinas</b><p>${esc(report.reviewNote||'Tidak ada catatan yang diberikan.')}</p></div>`:''}<div class="panel"><form id="reportForm"><div class="report-grid"><div class="field"><label>Tanggal kejadian *</label><input name="date" type="date" value="${esc(report?.date||today())}" required></div><div class="field"><label>Waktu kejadian *</label><input name="time" type="time" value="${esc(report?.time||'')}" required></div><div class="field"><label>Jenis kejadian *</label><select name="type"><option ${report?.type==='Kebakaran'?'selected':''}>Kebakaran</option><option ${report?.type==='Penyelamatan / non-kebakaran'?'selected':''}>Penyelamatan / non-kebakaran</option><option ${report?.type==='Lainnya'?'selected':''}>Lainnya</option></select></div><div class="field"><label>Kecamatan *</label><input name="kecamatan" value="${esc(report?.kecamatan||current.kecamatan||'')}" required></div><div class="field"><label>Desa/Kelurahan *</label><input name="desa" value="${esc(report?.desa||current.desa||'')}" required></div><div class="field"><label>Lokasi/alamat kejadian *</label><input name="location" value="${esc(report?.location||'')}" placeholder="Nama jalan, RT/RW, patokan lokasi" required></div><div class="field wide"><label>Peran Anda dalam kejadian *</label><div class="checks"><label><input type="checkbox" name="roles" value="Pelapor" ${report?.roles.includes('Pelapor')?'checked':''}> Pelapor kejadian</label><label><input type="checkbox" name="roles" value="Pembantu Pemadaman" ${report?.roles.includes('Pembantu Pemadaman')?'checked':''}> Pembantu pemadaman</label></div><div class="hint">Pilih sesuai peran yang benar-benar dilakukan. Bantuan pemadaman harus sesuai kompetensi, menggunakan perlindungan yang memadai, dan mengikuti arahan petugas berwenang.</div></div><div class="field wide"><label>Uraian singkat kegiatan</label><textarea name="description" placeholder="Jelaskan informasi yang dilaporkan atau bantuan yang dilakukan...">${esc(report?.description||'')}</textarea></div><div class="field wide"><label>${editing?'Tambah bukti foto/dokumen (opsional)':'Bukti foto (opsional)'} — JPG/PNG/WEBP/PDF maks. 10 MB per file</label><input name="evidence" type="file" accept=".jpg,.jpeg,.png,.webp,.pdf" multiple><div class="hint">${editing?'Bukti lama tetap tersimpan. File baru akan ditambahkan.':'Bukti akan diunggah ke penyimpanan privat Supabase.'}</div><div class="file-list" id="fileNames"></div></div></div><button class="primary" type="submit">${editing?'Kirim Ulang Laporan':'Kirim Laporan'}</button> <button type="button" class="soft" id="cancelReport">Batal</button></form></div>`;
+ const fileInput=$('[name=evidence]');fileInput.onchange=()=>$('#fileNames').textContent=Array.from(fileInput.files).map(f=>f.name).join(', ');
+ $('#cancelReport').onclick=()=>{active='history';renderNav();render()};
+ $('#reportForm').addEventListener('submit',async e=>{e.preventDefault();const btn=e.submitter||$('#reportForm').querySelector('button[type="submit"]');btn.disabled=true;
+  try{
+   const f=new FormData(e.target),selected=[...document.querySelectorAll('[name=roles]:checked')].map(x=>x.value);if(!selected.length)throw new Error('Pilih minimal satu peran.');
+   for(const file of fileInput.files)if(file.size>10*1024*1024)throw new Error(`File ${file.name} melebihi batas 10 MB.`);
+   const fields={tanggal_kejadian:f.get('date'),waktu_kejadian:f.get('time'),jenis_kejadian:f.get('type'),lokasi:f.get('location'),kecamatan:f.get('kecamatan'),desa:f.get('desa'),deskripsi:f.get('description')||''};
+   let kejadianId=reportId;
+   if(editing){
+    const {error:pe}=await sb.from('partisipasi').update({peran:selected}).eq('kejadian_id',reportId).eq('anggota_id',current.memberId);if(pe)throw pe;
+    for(const file of fileInput.files){const clean=file.name.replace(/[^a-zA-Z0-9._-]/g,'_'),path=`${current.id}/${reportId}_${Date.now()}_${clean}`;const {error:ue}=await sb.storage.from('bukti-redkar').upload(path,file,{upsert:false});if(ue)throw ue;const {error:ee}=await sb.from('eviden').insert({kejadian_id:reportId,diunggah_oleh:current.id,nama_file:file.name,path_file:path});if(ee)throw ee;}
+    const {error:ke}=await sb.from('kejadian').update({...fields,status_verifikasi:'Menunggu Verifikasi'}).eq('id',reportId).eq('dibuat_oleh',current.id).eq('status_verifikasi','Perlu Perbaikan');if(ke)throw ke;
+   }else{
+    const payload={dibuat_oleh:current.id,...fields,status_verifikasi:'Menunggu Verifikasi'};const {data:k,error:ke}=await sb.from('kejadian').insert(payload).select().single();if(ke)throw ke;kejadianId=k.id;
+    const {error:pe}=await sb.from('partisipasi').insert({kejadian_id:k.id,anggota_id:current.memberId,peran:selected});if(pe)throw pe;
+    for(const file of fileInput.files){const clean=file.name.replace(/[^a-zA-Z0-9._-]/g,'_'),path=`${current.id}/${k.id}_${Date.now()}_${clean}`;const {error:ue}=await sb.storage.from('bukti-redkar').upload(path,file,{upsert:false});if(ue)throw ue;const {error:ee}=await sb.from('eviden').insert({kejadian_id:k.id,diunggah_oleh:current.id,nama_file:file.name,path_file:path});if(ee)throw ee;}
+   }
+   toast(editing?'Laporan berhasil diperbaiki dan dikirim ulang.':'Laporan berhasil dikirim untuk diverifikasi.');active='history';renderNav();await loadData();render();
+  }catch(err){errMsg(err)}finally{btn.disabled=false}
+ });
+}
+async function review(id){const r=reports.find(x=>x.id===id);let choice=prompt('Ubah status laporan:\\n1 = Terverifikasi\\n2 = Perlu Perbaikan\\n3 = Ditolak','1');if(!choice)return;const map={'1':'Terverifikasi','2':'Perlu Perbaikan','3':'Ditolak'};if(!map[choice]){toast('Pilihan tidak valid');return}const note=prompt('Catatan verifikasi (opsional):','')||'';try{
+ const {error}=await sb.from('kejadian').update({status_verifikasi:map[choice]}).eq('id',id);if(error)throw error;
+ const {error:ve}=await sb.from('verifikasi').insert({kejadian_id:id,admin_id:current.id,status:map[choice],catatan:note});if(ve)throw ve;
+ toast('Status laporan diperbarui.');await loadData();render();
+ }catch(e){errMsg(e)}}
+async function viewReport(id){
+ const r=reports.find(x=>x.id===id);if(!r)return;
+ if(!roleIsAdmin()&&r.userId!==current.id){toast('Anda hanya dapat melihat laporan milik sendiri.');return;}
+ let evidenceHtml='';
+ if(!(r.files||[]).length){evidenceHtml='<p class="muted">Tidak ada bukti yang dilampirkan.</p>'}
+ else{
+  evidenceHtml='<p class="muted">Memuat bukti...</p>';
+  try{
+   const items=[];
+   for(const ev of r.files||[]){
+    const {data,error}=await sb.storage.from('bukti-redkar').createSignedUrl(ev.path_file,3600);
+    if(error)throw error;
+    if(data?.signedUrl){
+     const url=esc(data.signedUrl),name=esc(ev.nama_file||'Bukti');
+     const isImage=/\.(jpe?g|png|webp)$/i.test(ev.nama_file||'');
+     items.push(`<div class="evidence-card"><b>${name}</b>${isImage?`<a href="${url}" target="_blank" rel="noopener"><img class="evidence-preview" src="${url}" alt="${name}"></a>`:`<p><a href="${url}" target="_blank" rel="noopener">Buka / unduh bukti</a></p>`}</div>`);
+    }
+   }
+   evidenceHtml=items.join('')||'<p class="muted">Bukti tidak dapat dimuat.</p>';
+  }catch(err){console.error('Gagal membuat signed URL bukti:',err);evidenceHtml=`<p class="muted">Bukti belum dapat ditampilkan: ${esc(err.message||'akses ditolak')}. Periksa akses Storage akun Anda.</p>`}
+ }
+ const wrap=document.createElement('div');wrap.className='modal-backdrop';wrap.id='detailBackdrop';
+ wrap.innerHTML=`<section class="detail-modal"><div class="modal-head"><h3>Detail Laporan Partisipasi</h3><button type="button" class="soft" id="closeDetail">Tutup</button></div><div class="detail-grid"><div class="detail-item"><span class="muted">Anggota</span><br><b>${esc(r.memberName)}</b></div><div class="detail-item"><span class="muted">Tanggal & waktu</span><br><b>${fmt(r.date)} ${esc(r.time)}</b></div><div class="detail-item"><span class="muted">Jenis kejadian</span><br><b>${esc(r.type)}</b></div><div class="detail-item"><span class="muted">Lokasi</span><br><b>${esc(r.location)}, ${esc(r.desa)}, ${esc(r.kecamatan)}</b></div><div class="detail-item"><span class="muted">Peran</span><br><b>${esc(roles(r))}</b></div><div class="detail-item"><span class="muted">Status</span><br>${status(r.status)}</div></div><div class="detail-item"><span class="muted">Uraian</span><p>${esc(r.description||'-')}</p></div><h3 style="margin-top:18px">Bukti Foto / Dokumen</h3><div id="evidenceContent">${evidenceHtml}</div></section>`;
+ document.body.appendChild(wrap);
+ wrap.querySelector('#closeDetail').addEventListener('click',()=>wrap.remove());
+ wrap.addEventListener('click',e=>{if(e.target===wrap)wrap.remove()});
+}
+function exportCSV(rows){
+ const data=[['Tanggal','Waktu','Jenis Kejadian','Anggota','Kecamatan','Desa','Lokasi','Peran','Status','Uraian'],...rows.map(r=>[r.date,r.time,r.type||'-',r.memberName,r.kecamatan,r.desa,r.location,roles(r),r.status,r.description||''])];
+ const csv=data.map(row=>row.map(v=> '"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\r\n');
+ const blob=new Blob(['\uFEFF'+csv],{type:'text/csv;charset=utf-8;'});
+ const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='rekap-partisipasi-sipredkar-'+($('#recapMonth')?.value||monthNow())+'.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+async function init(){
+ const {data:{session},error}=await sb.auth.getSession();if(error){errMsg(error);return}
+ if(session){try{await loadProfile();await showApp()}catch(e){errMsg(e);await sb.auth.signOut()}}
+}
+init();
+</script></body></html>
